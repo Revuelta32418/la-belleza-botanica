@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Belleza Botânica — Cosmética Artesanal</title>
+  <link rel="stylesheet" type="text/css" href="css/indexStyle.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+  <header id="siteHeader">
+    <a href="#top" class="logo">
+      La Belleza Botânica
+    </a>
+    <nav id="siteNav">
+      <a href="#top" class="nav-link">Início</a>
+      <a href="#sobre" class="nav-link">Sobre</a>
+      <a href="#produtos" class="nav-link">Produtos</a>
+      <a href="#contato" class="nav-link">Contato</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <section class="hero" id="top">
+
+    <p class="eyebrow">Cosmética Artesanal · Passos, MG</p>
+    <h1>La Belleza Botánica</h1>
+    <p class="tagline">"El amor tiene aroma"</p>
+    <p class="desc">Cosméticos naturais para cuidados com sua pele e perfumes para encantar seu ambiente </p>
+    <div class="cta-row">
+      <a href="#produtos" class="btn btn-primary">Ver produtos</a>
+      <a href="#sobre" class="btn btn-outline">Conhecer a marca</a>
+    </div>
+
+    <div class="scroll-hint"><span>Role</span><span class="line"></span></div>
+  </section>
+
+  <section class="about" id="sobre">
+    <div class="container about-grid">
+      <img class="about-img" src="imagens/logo_fundo.png" width="500">
+
+      <div>
+        <p class="eyebrow reveal">Nossa história</p>
+        <h2 class="reveal">Cuidado que nasce da natureza, feito à mão</h2>
+        <p class="reveal">A La Belleza Botânica é uma cosmética artesanal criada por Patrícia Revuelta.
+          Cada produto é formulado à mão, unindo ingredientes botânicos — argilas, óleos
+          vegetais, manteigas e extratos naturais — a uma pitada de ciência cosmética.</p>
+        <p class="reveal">Acreditamos que o cuidado com a pele é investir na beleza e na saúde do amanhã, afinal, os
+          cuidados de hoje constroem a pele que você terá no futuro.</p>
+        <p class="about-signature reveal">— Patrícia Revuelta</p>
+        <div class="stat-row reveal">
+          <div class="stat">
+            <div class="num">100%</div>
+            <div class="label">Artesanal</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="produtos">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Catálogo</p>
+        <h2>Nossos produtos</h2>
+        <div class="branch-divider">
+          <svg viewBox="0 0 60 16" fill="none" stroke-width="1">
+            <path d="M2 8h20M40 8h18M22 8c3-4 8-5 8-5s5 1 8 5c-3 4-8 5-8 5s-5-1-8-5Z" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="cat-nav">
+        <button class="cat-pill active" data-target="carousel-sabonetes">Sabonetes</button>
+        <button class="cat-pill" data-target="carousel-facial">Cuidado Facial</button>
+        <button class="cat-pill" data-target="carousel-corpo">Corpo &amp; Lábios</button>
+      </div>
+
+      <!-- SABONETES -->
+      <div class="carousel-block" id="carousel-sabonetes">
+        <div class="carousel-head">
+          <h3>Sabonetes em Barra</h3>
+          <div class="carousel-controls">
+            <button class="car-btn prev" data-car="track-sabonetes"><svg viewBox="0 0 24 24" fill="none"
+                stroke-width="2">
+                <path d="M15 18l-6-6 6-6" />
+              </svg></button>
+            <button class="car-btn next" data-car="track-sabonetes"><svg viewBox="0 0 24 24" fill="none"
+                stroke-width="2">
+                <path d="M9 18l6-6-6-6" />
+              </svg></button>
+          </div>
+        </div>
+        <div class="carousel-track" id="track-sabonetes">
+
+          <article class="card">
+            <div class="card-media">
+              <span class="card-tag">Mais Vendido</span>
+              <img src="imagens/produtos/sabonetes_barra/curcuma.jpeg">
+            </div>
+            <div class="card-body">
+              <h4>Sabonete Cúrcuma</h4>
+              <p>⁠Antioxidante, controle oleosidade, antibacteriano e anti-inflamatório.</p>
+              <div class="card-foot"><span class="price">R$14,90</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="imagens/produtos/sabonetes_barra/argila_branca_dolamita.jpeg">
+            </div>
+            <div class="card-body">
+              <h4>Sabonete Argila Branca e Colamita</h4>
+              <p>Purifica, controla oleosidade e revitaliza a pele.</p>
+              <div class="card-foot"><span class="price">R$14,90</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="imagens/produtos/sabonetes_barra/barbatimao.jpeg">
+            </div>
+            <div class="card-body">
+              <h4>Sabonete Barbatimão e Aloe Vera</h4>
+              <p>Cicatrizante, hidratante, calmante, antisséptico e regenerador</p>
+              <div class="card-foot"><span class="price">R$14,90</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <span class="card-tag">Mais Vendido</span>
+              <img src="imagens/produtos/sabonetes_barra/cabra_cupuacu.jpeg">
+            </div>
+            <div class="card-body">
+              <h4>Sabonete Leite Cabra e Manteiga Cupuaçu</h4>
+              <p>Hidrata profundamente, nutre e previne ressecamento</p>
+              <div class="card-foot"><span class="price">R$14,90</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="imagens/produtos/sabonetes_barra/argila_roxa.jpeg">
+            </div>
+            <div class="card-body">
+              <h4>Sabonete de Argila Roxa</h4>
+              <p>⁠Rejuvenece e hidrata profundamente, reduzindo oleosidade. Deixa a pele tonificada com brilho natural e
+                saudável.</p>
+              <div class="card-foot"><span class="price">R$14,90</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="imagens/produtos/sabonetes_barra/argila_amarela.jpeg">
+            </div>
+            <div class="card-body">
+              <h4>Sabonete Argila Amarela</h4>
+              <p>⁠Estimula colágeno e revitaliza a pele.</p>
+              <div class="card-foot"><span class="price">R$14,90</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="imagens/produtos/sabonetes_barra/carvao_ativado.jpeg">
+            </div>
+            <div class="card-body">
+              <h4>Carvão Ativado</h4>
+              <p>Purifica, desintoxica e controla a oleosidade.</p>
+              <div class="card-foot"><span class="price">R$14,90</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="imagens/produtos/sabonetes_barra/extrato_maracuja.jpeg">
+            </div>
+            <div class="card-body">
+              <h4>Sabonete Extrato de Maracujá</h4>
+              <p>⁠Com extrato da folha do maracujá, limpa, acalma, suaviza e proporciona frescor à pele naturalmente.
+              </p>
+              <div class="card-foot"><span class="price">R$14,90</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="imagens/produtos/sabonetes_barra/po_beterraba.jpeg">
+            </div>
+            <div class="card-body">
+              <h4>Sabonete de Pó de Beterraba</h4>
+              <p>⁠Com pó de beterraba, esfolia suavemente, revitaliza e deixa a pele macia e luminosa.⁠</p>
+              <div class="card-foot"><span class="price">R$14,90</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+
+        </div>
+      </div>
+
+      <!-- FACIAL -->
+      <div class="carousel-block" id="carousel-facial">
+        <div class="carousel-head">
+          <h3><span class="cat-icon" style="background:var(--gold-soft)">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#5e4a6d" stroke-width="1.6">
+                <circle cx="12" cy="12" r="8" />
+                <path d="M12 8v4l3 2" />
+              </svg>
+            </span>Cuidado Facial</h3>
+          <div class="carousel-controls">
+            <button class="car-btn prev" data-car="track-facial"><svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                <path d="M15 18l-6-6 6-6" />
+              </svg></button>
+            <button class="car-btn next" data-car="track-facial"><svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                <path d="M9 18l6-6-6-6" />
+              </svg></button>
+          </div>
+        </div>
+        <div class="carousel-track" id="track-facial">
+
+          <article class="card">
+            <div class="card-media" style="background:linear-gradient(135deg,#2b2a24,#5e4a6d)">
+              <span class="card-tag">Ritual de Pureza</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3">
+                <circle cx="12" cy="12" r="7" />
+                <path d="M9 12h6M12 9v6" />
+              </svg>
+            </div>
+            <div class="card-body">
+              <h4>Máscara Argila &amp; Carvão Ativado</h4>
+              <p>Minimiza poros, controla a oleosidade e proporciona limpeza profunda com a força da argila e do carvão.
+              </p>
+              <div class="card-foot"><span class="price">120g</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" style="background:linear-gradient(135deg,#e08a5b,#b8863f)">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3">
+                <path d="M12 3v4M12 17v4M4.2 6.2l2.8 2.8M17 15l2.8 2.8M3 12h4M17 12h4M4.2 17.8L7 15M17 9l2.8-2.8" />
+              </svg>
+            </div>
+            <div class="card-body">
+              <h4>Sérum Rejuvenescedor</h4>
+              <p>Ativos de alta performance com fórmulas botânicas para revitalizar, iluminar e devolver viço à pele do
+                rosto.</p>
+              <div class="card-foot"><span class="price">Sérum</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" style="background:linear-gradient(135deg,#a9b48c,#4b5d3f)">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3">
+                <path d="M4 12h16M8 6l-4 6 4 6M16 6l4 6-4 6" />
+              </svg>
+            </div>
+            <div class="card-body">
+              <h4>Tônico Facial</h4>
+              <p>Limpa, renova e prepara a pele para os próximos passos da rotina, com toque revitalizante e
+                refrescante.</p>
+              <div class="card-foot"><span class="price">Tônico</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" style="background:linear-gradient(135deg,#f0e6cf,#c9a356)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#333f28" stroke-width="1.3">
+                <rect x="6" y="6" width="12" height="14" rx="2" />
+                <path d="M9 6V4h6v2" />
+              </svg>
+            </div>
+            <div class="card-body">
+              <h4>Creme Hidratante Diário</h4>
+              <p>Textura suave e absorção rápida, com óleo de copaíba e extrato de gérmen de trigo para uma pele
+                saudável.</p>
+              <div class="card-foot"><span class="price">150g</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- CORPO E LABIOS -->
+      <div class="carousel-block" id="carousel-corpo">
+        <div class="carousel-head">
+          <h3><span class="cat-icon" style="background:var(--purple-soft)">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--purple-deep)"
+                stroke-width="1.6">
+                <path d="M12 21s-7-4.5-7-10a4.5 4.5 0 0 1 7-3.7A4.5 4.5 0 0 1 19 11c0 5.5-7 10-7 10Z" />
+              </svg>
+            </span>Corpo &amp; Lábios</h3>
+          <div class="carousel-controls">
+            <button class="car-btn prev" data-car="track-corpo"><svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                <path d="M15 18l-6-6 6-6" />
+              </svg></button>
+            <button class="car-btn next" data-car="track-corpo"><svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                <path d="M9 18l6-6-6-6" />
+              </svg></button>
+          </div>
+        </div>
+        <div class="carousel-track" id="track-corpo">
+
+          <article class="card">
+            <div class="card-media" style="background:linear-gradient(135deg,#d97a8a,#5e4a6d)">
+              <span class="card-tag">Novo</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3">
+                <rect x="9" y="3" width="6" height="18" rx="3" />
+              </svg>
+            </div>
+            <div class="card-body">
+              <h4>Lip Balm Hidratante</h4>
+              <p>Feito com manteigas e óleos naturais para hidratar os lábios com suavidade, proteção e um cheiro
+                delicioso.</p>
+              <div class="card-foot"><span class="price">4,5ml</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" style="background:linear-gradient(135deg,#eef1e6,#a9b48c)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#333f28" stroke-width="1.3">
+                <rect x="8" y="4" width="8" height="16" rx="4" />
+                <circle cx="12" cy="9" r="1.4" fill="#333f28" />
+              </svg>
+            </div>
+            <div class="card-body">
+              <h4>Desodorante Natural Hidratante</h4>
+              <p>Com leite de cabra e D-pantenol, protege, controla o odor e cuida da pele sensível das axilas.</p>
+              <div class="card-foot"><span class="price">Roll-on</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" style="background:linear-gradient(135deg,#2d2a1e,#4b5d3f)">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3">
+                <circle cx="12" cy="12" r="8" />
+                <path d="M12 4a8 8 0 0 1 0 16" />
+              </svg>
+            </div>
+            <div class="card-body">
+              <h4>Sabonete de Carvão Ativado</h4>
+              <p>Desintoxicação profunda, controle da oleosidade e limpeza de poros para uma pele mais luminosa.</p>
+              <div class="card-foot"><span class="price">Detox</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" style="background:linear-gradient(135deg,#c9a356,#7f6390)">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3">
+                <path d="M4 12h16M8 6l-4 6 4 6M16 6l4 6-4 6" />
+              </svg>
+            </div>
+            <div class="card-body">
+              <h4>Trio Maravilhoso</h4>
+              <p>Sérum, tônico e creme juntos em um ritual completo para uma pele limpa, hidratada, iluminada e cheia de
+                vida.</p>
+              <div class="card-foot"><span class="price">Kit</span>
+                <span class="add"><i class="bi bi-cart-plus"></i></span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section values">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Por que escolher a La Belleza Botanica</p>
+        <h2>Nossos valores</h2>
+      </div>
+      <div class="values-grid">
+        <div class="value-card reveal">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4">
+              <path d="M12 2c0 6-4 8-4 14a4 4 0 0 0 8 0c0-6-4-8-4-14Z" />
+            </svg></div>
+          <h4>Ingredientes naturais</h4>
+          <p>Argilas, óleos e extratos botânicos selecionados, sem excesso de químicos, respeitando a pele.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4">
+              <path d="M12 21s-7-4.5-7-10a4.5 4.5 0 0 1 7-3.7A4.5 4.5 0 0 1 19 11c0 5.5-7 10-7 10Z" />
+            </svg></div>
+          <h4>Feito com amor</h4>
+          <p>Produção artesanal, em pequenos lotes, com atenção a cada detalhe do início ao fim.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4">
+              <path d="M9 12l2 2 4-4" />
+              <circle cx="12" cy="12" r="9" />
+            </svg></div>
+          <h4>Não testado em animais</h4>
+          <p>Cosmética consciente, que une ciência e respeito à natureza em cada fórmula.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="quote-strip reveal">
+    <p>"Seu momento de cuidado começa aqui — o amor tem aroma, e a pele merece esse ritual todos os dias."</p>
+    <span>Paty Revuelta — La Belleza Botânica</span>
+  </div>
+
+  <section class="section" id="contato">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Fale com a gente</p>
+        <h2>Vamos conversar</h2>
+        <p>Tem dúvidas sobre algum produto, quer fazer um pedido personalizado ou revender a linha La Belleza Botânica?
+          <br>
+          Envie uma mensagem.
+        </p>
+        <ul class="contact-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6">
+              <path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12Z" />
+              <circle cx="12" cy="9" r="2.4" />
+            </svg> Passos, Minas Gerais</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="M3 7l9 6 9-6" />
+            </svg> labellezabotanica@gmail.com</li>
+        </ul>
+        <div class="social-row">
+          <a href="https://www.instagram.com/la_bellezabotanica" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="bi bi-instagram"></i> Instagram
+          </a>
+          <a href="https://wa.me/5535999810074" aria-label="WhatsApp">
+            <i class="bi bi-whatsapp"></i> Whatsapp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     CARRINHO DE COMPRAS
+     #cartWrapper  → fica fixo embaixo da tela, junta painel + barra
+     #cartPanel    → painel que sobe com a lista de produtos
+     #cartBar      → barra sempre visível, com total e botão de abrir
+     ============================================================ -->
+  <div id="cartWrapper">
+
+    <div id="cartPanel">
+      <div id="cartItemsList">
+        <!-- os itens do carrinho são inseridos aqui automaticamente pelo JS -->
+      </div>
+      <p id="cartEmptyMsg">Seu carrinho está vazio.</p>
+    </div>
+
+    <section id="cartBar">
+      <div id="cartSummary" role="button" tabindex="0" aria-label="Abrir carrinho">
+        <p>Seu carrinho:</p>
+        <span id="cartTotal">R$0,00</span>
+      </div>
+
+      <a id="abrir-carrinho" role="button" tabindex="0" aria-label="Abrir carrinho">
+        <i class="bi bi-caret-up-fill"></i>
+      </a>
+
+      <span id="botaoWhatsapp">
+        <i class="bi bi-whatsapp"></i> Finalizar compra
+      </span>
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="logo-foot">"El amor tiene aroma"</div>
+      <p>La Belleza Botânica · Cosmética Artesanal · Passos, MG</p>
+      <p class="fine">© <span id="year"></span> La Belleza Botânica. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/indexJs.js"></script>
+
+</body>
+
+</html>
