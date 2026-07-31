@@ -30,11 +30,9 @@ body {
     overflow-x: hidden;
 }
 
-h1,
-h2,
-h3,
-.script {
-    font-family: 'Cormorant Garamond', serif;
+h1, h2, h3,.script { 
+    
+    font-family: serif, sans-serif;
     font-weight: 500;
 }
 
@@ -77,13 +75,6 @@ a {
     height: 20px;
     stroke: var(--gold);
     opacity: 0.75;
-}
-
-.branch-divider .dot {
-    width: 5px;
-    height: 5px;
-    border-radius: 50%;
-    background: var(--gold);
 }
 
 /* ---------- reveal on scroll ---------- */
@@ -210,12 +201,6 @@ nav a:hover::after {
         radial-gradient(circle at 85% 75%, rgba(75, 93, 63, 0.16), transparent 50%),
         var(--cream);
     overflow: hidden;
-}
-
-@keyframes draw {
-    to {
-        stroke-dashoffset: 0;
-    }
 }
 
 @keyframes fadeIn {
@@ -520,18 +505,12 @@ nav a:hover::after {
 
 .car-btn:hover {
     background-color: rgba(45, 42, 30, 0.3);
-    ;
-}
-
-.car-btn:hover i {
-    stroke: var(--cream);
 }
 
 .car-btn i {
     width: 16px;
     height: 16px;
     color: var(--ink);
-    transition: stroke .3s ease;
 }
 
 .carousel-track {
@@ -627,6 +606,10 @@ nav a:hover::after {
     line-height: 1.6;
     color: rgba(45, 42, 30, 0.66);
     flex: 1;
+}
+
+.card-body p b{
+    font-weight: 750;
 }
 
 .card-foot {
@@ -818,10 +801,6 @@ nav a:hover::after {
 
 .social-row a i {
     margin-right: 5px;
-}
-
-.social-row a:hover {
-    stroke: var(--cream);
 }
 
 /*----------carrinho de produtos--------*/
