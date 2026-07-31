@@ -7,7 +7,10 @@ window.addEventListener('scroll', () => {
 // mobile nav
 const nav = document.getElementById('siteNav');
 const navToggle = document.getElementById('navToggle');
+const navClose = document.getElementById('navClose');
+
 navToggle.addEventListener('click', () => nav.classList.toggle('open'));
+navClose.addEventListener('click', () => nav.classList.remove('open'));
 document.querySelectorAll('.nav-link').forEach(l => l.addEventListener('click', () => nav.classList.remove('open')));
 
 // reveal on scroll

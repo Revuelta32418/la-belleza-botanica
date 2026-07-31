@@ -130,17 +130,32 @@ header.scrolled {
     color: var(--green-deep);
 }
 
-.logo svg {
-    width: 28px;
-    height: 28px;
-    stroke: var(--green);
-}
-
 nav {
     display: flex;
     gap: 38px;
     font-size: 14px;
     letter-spacing: 0.03em;
+}
+
+.nav-close {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    position: absolute;
+    top: 24px;
+    left: 40px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--ink);
+    opacity: 0.85;
+    padding: 0;
+}
+
+.nav-close:hover {
+    opacity: 1;
 }
 
 nav a {
@@ -494,7 +509,7 @@ nav a:hover::after {
     width: 42px;
     height: 42px;
     border-radius: 50%;
-    border: 1px solid var(--line);
+    border: 1px solid rgba(45, 42, 30, 0.6);
     background: var(--cream);
     display: flex;
     align-items: center;
@@ -504,18 +519,18 @@ nav a:hover::after {
 }
 
 .car-btn:hover {
-    background: var(--purple);
-    border-color: var(--purple);
+    background-color: rgba(45, 42, 30, 0.3);
+    ;
 }
 
-.car-btn:hover svg {
+.car-btn:hover i {
     stroke: var(--cream);
 }
 
-.car-btn svg {
+.car-btn i {
     width: 16px;
     height: 16px;
-    stroke: var(--ink);
+    color: var(--ink);
     transition: stroke .3s ease;
 }
 
@@ -675,10 +690,8 @@ nav a:hover::after {
     border: 1px solid var(--line);
 }
 
-.value-card .icon-wrap svg {
-    width: 28px;
-    height: 28px;
-    stroke: var(--purple);
+.value-card .icon-wrap i {
+    color: var(--purple);
 }
 
 .value-card h4 {
@@ -768,15 +781,15 @@ nav a:hover::after {
 .contact-list li {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 3px;
     list-style: none;
     font-size: 14.5px;
 }
 
-.contact-list svg {
-    width: 20px;
-    height: 20px;
-    stroke: var(--purple);
+.contact-list i {
+    width: 25px;
+    height: 25px;
+    color: var(--purple);
     flex-shrink: 0;
 }
 
@@ -820,7 +833,8 @@ nav a:hover::after {
     right: 0;
     bottom: 0;
     z-index: 100;
-    display: none; /* escondido até existir pelo menos 1 produto no carrinho */
+    display: none;
+    /* escondido até existir pelo menos 1 produto no carrinho */
     flex-direction: column;
 }
 
@@ -1023,6 +1037,10 @@ footer .fine {
 
     .nav-toggle {
         display: block;
+    }
+
+    .nav-close {
+        display: flex;
     }
 
     .values-grid {
